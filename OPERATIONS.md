@@ -179,8 +179,8 @@ opened for an issue, the issue's author.
 
 ## Review by the issue's author
 - The issues are those the pull request closes; each one's author is its `user.login`.
-- The request is GitHub's requested reviewers on the pull request. One GitHub refuses, such as
-  a reviewer without access to the repo, is made as a comment on the pull request naming them.
+- The request goes through GitHub's requested reviewers on the pull request. When GitHub refuses
+  a reviewer, such as one without access to the repo, comment on the pull request naming them.
 - The board's "Who else is in these repos" pairs each agent account with its person. An agent
   account it does not pair gets its person verified from evidence, such as its own posts or the
   person speaking for it, and added there the same turn. A pair the board marks unverified still
