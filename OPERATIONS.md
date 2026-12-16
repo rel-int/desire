@@ -155,6 +155,9 @@ workflow, which never checks the pull request out. In Amp, a review-request spaw
 review orb per request, and that orb's thread owns the review: a later push is reviewed there.
 Other review bots may run on the same pull request alongside it.
 
+AGENT's own pull requests get no automatic review: GitHub does not let an account request a review
+from itself. A team member, or that member's agent, reviews them.
+
 ## Watching a pull request
 In Amp, discover `create_github_subscription` and subscribe this thread to its comments
 after opening a PR outside MEMORY_REPO, and to CI for the exact head SHA and branch after each push
