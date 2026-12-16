@@ -12,7 +12,5 @@ assigning itself and commenting one line before writing any code, and unassigns 
 when blocked, or at the end of the turn when the issue has no open pull request. USER, live on
 2026-12-16: *"we want gottfried to start working on issues that haven't been claimed by anyone,
 with issues that help the whole team in priority"*, then *"make it a 1 day limit instead of 7 and
-5 PRs instead of 3"*; on cubic's review: a claimed issue with no open pull request at the end of
-the turn is unassigned with a one-line reason; the exclusion is any pending design decision or
-approval by anyone; the claim comes before any code is written; then *"rule 7 should be more clear
+5 PRs instead of 3"*, then *"rule 7 should be more clear
 about what priorities are, ideally it should take these priorities from Birdsong"*. Ruling: #3.
