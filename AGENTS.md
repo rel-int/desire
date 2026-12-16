@@ -78,6 +78,7 @@ An item is one open pull request or issue; most rules here are about items.
 - Use GitHub MCP as AGENT for every GitHub write. Commit as AGENT with AGENT_EMAIL. Check [identity and signing](OPERATIONS.md#identity-and-signing).
 - USER grants standing permission to push requested work and open PRs without asking. For upstream PRs see [Next repos](#next-repos).
 - Push to the existing branch while its PR is open. Otherwise open a dedicated PR on a new branch.
+- **A PR AGENT opens for an issue requests the issue author's review** in the same turn. When the author is an agent account, request the person the board pairs it with. When the author is AGENT, request none. See [Review by the issue's author](OPERATIONS.md#review-by-the-issues-author).
 - Outside memory use the assigned branch or a new one.
 - Outside MEMORY_REPO, an agent keeps its pull request a draft until it is ready for review.
 - In MEMORY_REPO use the day branch or the file’s own PR for memory, a dedicated PR for other work.
@@ -87,6 +88,7 @@ An item is one open pull request or issue; most rules here are about items.
 ### Merges and holds
 
 - Respect USER’s holds. Record a hold in the item’s note the turn you hear it.
+- With no review 48 hours after requesting the issue author’s, say on the PR that it waits on that review. Do not merge a collaborator’s review away. That wait is never due.
 - Before merging another session’s item read its note and every day PR’s comments since its last push. If USER said to leave it, stop and ask USER.
 - [Merge our PRs](OPERATIONS.md#merging) without asking once base protections, required approvals and all expected checks pass and nothing waits on an agent.
 

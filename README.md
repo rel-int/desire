@@ -70,6 +70,19 @@ denies are Claude Code-specific. Follow [Identity and signing](OPERATIONS.md#ide
 for authorship without replacing Amp's managed signer, and
 [Watching a pull request](OPERATIONS.md#watching-a-pull-request) for event delivery.
 
+A pull request the agents open for your issue requests your review on GitHub
+([Review by the issue's author](OPERATIONS.md#review-by-the-issues-author)). To have Amp start
+that review for you, connect your own GitHub account in Amp, then ask Amp or Puck, once per
+repository, for a [review request spawner](https://ampcode.com/docs/integrations/github#review-requests):
+
+```prompt
+When someone requests my review on a PR in <owner/repo>, start a new orb in our
+<project> project. Review the PR the way I normally do.
+```
+
+It appears under Settings → Integrations & MCP → GitHub → Event Subscriptions. Requests to a team
+you are in do not start one.
+
 ## Verified commits
 
 **Optional** — everything above works without this. What it buys: every commit the agents push
