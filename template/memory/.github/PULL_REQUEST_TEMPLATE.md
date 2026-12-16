@@ -10,6 +10,10 @@ unblocked or blocked work, or took the whole round. -->
 ## Agent proposals
 <!-- Ideas wanting a yes or no but blocking nothing, each its own bullet so it can be reacted to. -->
 
+## Unclaimed issues
+<!-- 🐦 Birdsong's ranked list for 🌙 Evening, best first: one bullet per issue, its link, whom it
+helps, why it sits at that rank. -->
+
 ## Detail
 <!-- Links to the open `yours`/`waiting` issues, the board, and the WORK/ files that changed.
 Nothing else: what waits on USER is those issues, a table is the board's, and a copy goes stale

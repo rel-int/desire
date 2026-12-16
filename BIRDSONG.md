@@ -18,6 +18,16 @@ these steps in order:
    trend on the board ([`OPERATIONS.md`](OPERATIONS.md#measuring-drift)). The upstream slices it
    proposes go under `Agent proposals`.
 6. **Read** the open issues and pull requests, in WORK_REPOS and DESIRE_REPO, and plan the day.
+   It ranks the unclaimed issues in WORK_REPOS
+   ([`OPERATIONS.md`](OPERATIONS.md#unclaimed-issues)) for 🌙 Evening, team-wide first:
+   1. CI and tooling that block other people's pull requests
+   2. shared docs and onboarding
+   3. bugs in shared library code
+   4. the rest
+
+   Within a tier, the one that unblocks more people or pull requests ranks higher. The ranked
+   list goes in the day PR's description (step 8), each entry the issue and one line on who it
+   helps and why it ranks there.
 7. **Update the board**: what collides with what and what merge order is forced, nothing else.
    A caution the board or a `WORK/` note carries (hands off, blocked, waits on) is checked against
    its reason, and deleted once that reason no longer holds.
