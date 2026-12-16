@@ -53,6 +53,13 @@ public name beyond the protocol it completes, no stated convention changed, no p
 the issue leaves open. A bug an open pull request already addresses is left to it, and so is one
 whose issue carries an unanswered ask from either installation working the next repo.
 
+## Unclaimed issues
+An issue is unclaimed when it has no assignee, no open pull request references it, nobody
+commented in the last day that they are working on it, and it waits on nobody's design decision
+or APPROVE_EMOJI, such as a research brief awaiting its author's approval. To claim one, AGENT
+assigns it to itself and comments one line saying it is taking it. Blocked, it unassigns itself
+and says why on the issue.
+
 ## Reading the sweep
 [`sweep.py`](template/memory/.agents/skills/sweep/sweep.py) runs from the MEMORY_REPO clone as
 `.agents/skills/sweep/sweep.py [--since <ISO8601>] <owner/repo> [number...]`. No GitHub MCP tool

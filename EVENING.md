@@ -27,11 +27,18 @@ and keeps everything else moving. It runs these steps in order:
    needs a decision gets its ask and is set aside until it is answered or due
    ([`AGENTS.md`](AGENTS.md#issues-and-asks)); a few bugs in one module may share a
    pull request, merged once its checks pass.
-6. **Everywhere else, build nothing new** beyond USER's explicit orders. Keep our open items
-   moving instead: answer their threads, fix their CI, resolve their conflicts, and do the
-   points of their plan USER approved. On a repo with personal folders it runs `folder-merge` and
-   merges what says `merge`, after reading each note for a hold.
-7. **Close the turn**: the `WORK/` note of every item it worked, and one comment on the day PR, never
+6. **Everywhere else, build nothing new** beyond USER's explicit orders and the issues of step 7.
+   Keep our open items moving instead: answer their threads, fix their CI, resolve their
+   conflicts, and do the points of their plan USER approved. On a repo with personal folders it
+   runs `folder-merge` and merges what says `merge`, after reading each note for a hold.
+7. **Take up to 5 unclaimed issues** in WORK_REPOS, after our own open items, one pull request
+   each. It claims each before writing any code
+   ([`OPERATIONS.md`](OPERATIONS.md#unclaimed-issues)), team-wide first:
+   1. CI and tooling that block other people's pull requests
+   2. shared docs and onboarding
+   3. bugs in shared library code
+   4. the rest
+8. **Close the turn**: the `WORK/` note of every item it worked, and one comment on the day PR, never
    that PR's description.
 
 Three things hold at every step:
