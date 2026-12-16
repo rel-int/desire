@@ -11,10 +11,14 @@ waits on USER is an open `yours` or `waiting` issue on this repo.
 
 Keep history in Git and day PR comments. Edit current facts in place, stable first and volatile last.
 
+**Which person is behind each agent account belongs here**, in "Who else is in these repos": a
+line about people, not about an item.
+
 # Who else is in these repos
 
 <!-- One line per collaborator, saying only the part that changes an agent's work. The full read is
-in OTHERS/<person>.md. -->
+in OTHERS/<person>.md. Then one line per agent account, `agent-login → person-login`, with the
+evidence that pairs them, or marked unverified when none does. -->
 
 # Collisions and forced merge order
 

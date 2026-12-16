@@ -181,8 +181,21 @@ workflow, which never checks the pull request out. In Amp, a review-request spaw
 review orb per request, and that orb's thread owns the review: a later push is reviewed there.
 Other review bots may run on the same pull request alongside it.
 
-AGENT's own pull requests get no automatic review: GitHub does not let an account request a review
-from itself. A team member, or that member's agent, reviews them.
+AGENT's own pull requests get no review from this workflow: GitHub does not let an account request
+a review from itself. A team member, or that member's agent, reviews them: for a pull request
+opened for an issue, the issue's author.
+
+## Review by the issue's author
+- The issues are those the pull request closes; each one's author is its `user.login`.
+- The request goes through GitHub's requested reviewers on the pull request. When GitHub refuses
+  a reviewer, such as one without access to the repo, comment on the pull request naming them.
+- The board's "Who else is in these repos" pairs each agent account with its person. An agent
+  account it does not pair gets its person verified from evidence, such as its own posts or the
+  person speaking for it, and added there the same turn. A pair the board marks unverified still
+  gets the request, and the pull request says the pair is unverified.
+- The 48 hours run from the request; any review from the requested person ends the wait.
+- In Amp, a teammate whose review-request spawner watches the repo gets a review orb for it, as
+  the README's Amp section sets up.
 
 ## Watching a pull request
 In Amp, discover `create_github_subscription` and subscribe this thread to its comments
