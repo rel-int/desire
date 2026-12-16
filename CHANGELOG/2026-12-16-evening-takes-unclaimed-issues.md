@@ -7,4 +7,4 @@ unassigns itself saying why when blocked. Order: CI and tooling blocking other p
 requests, shared docs and onboarding, bugs in shared library code, the rest. USER, live on
 2026-12-16: *"we want gottfried to start working on issues that haven't been claimed by anyone,
 with issues that help the whole team in priority"*, then *"make it a 1 day limit instead of 7 and
-5 PRs instead of 3"*. Ruling: desire#3.
+5 PRs instead of 3"*. Ruling: #3.
