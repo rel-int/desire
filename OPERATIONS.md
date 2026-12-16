@@ -146,6 +146,13 @@ checks, approvals, resolved threads. GitHub says when that is met, with a `merge
 `clean` or `has_hooks` on the head being merged. Every expected check must also have passed, and
 no thread may wait on an agent. A push can void an approval the rulesets count.
 
+## Requesting a review
+Each WORK_REPO has a GitHub workflow that requests AGENT's review on a pull request when it opens
+ready for review or is marked ready (`pull_request` events `opened` with `draft` false, and
+`ready_for_review`); a draft gets no request. In Amp, a review-request spawner starts one review orb
+per request, and that orb's thread owns the review: a later push is reviewed there.
+Other review bots may run on the same pull request alongside it.
+
 ## Watching a pull request
 In Amp, discover `create_github_subscription` and subscribe this thread to its comments
 after opening a PR outside MEMORY_REPO, and to CI for the exact head SHA and branch after each push
