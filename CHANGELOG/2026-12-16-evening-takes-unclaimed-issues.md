@@ -1,4 +1,4 @@
-**🌙 Evening takes the top 5 of 🐦 Birdsong's ranked unclaimed issues a night in WORK_REPOS**
+**🌙 Evening takes up to 5 of 🐦 Birdsong's top-ranked unclaimed issues a night in WORK_REPOS**
 (`EVENING.md`, `BIRDSONG.md`, `OPERATIONS.md`, `template/memory/.github/PULL_REQUEST_TEMPLATE.md`)
 — after our own open items, one pull request each, re-checking each claim live; step 6 no longer
 keeps it from building them. Birdsong ranks the unclaimed issues in step 6, team-wide first: CI and
