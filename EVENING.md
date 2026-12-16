@@ -38,12 +38,10 @@ and keeps everything else moving. It runs these steps in order:
    conflicts, and do the points of their plan USER approved. On a repo with personal folders it
    runs `folder-merge` and merges what says `merge`, after reading each note for a hold.
 7. **Take up to 5 unclaimed issues** in WORK_REPOS, after our own open items, one pull request
-   each. It claims each before writing any code
-   ([`OPERATIONS.md`](OPERATIONS.md#unclaimed-issues)), team-wide first:
-   1. CI and tooling that block other people's pull requests
-   2. shared docs and onboarding
-   3. bugs in shared library code
-   4. the rest
+   each: the top 5 of 🐦 Birdsong's ranked list in the day PR's description
+   ([`BIRDSONG.md`](BIRDSONG.md)) that are still unclaimed when it runs, re-checked live. It
+   claims each before writing any code ([`OPERATIONS.md`](OPERATIONS.md#unclaimed-issues)).
+   Without that list, it ranks them itself in the same order.
 8. **Close the turn**: the `WORK/` note of every item it worked, and one comment on the day PR, never
    that PR's description.
 
