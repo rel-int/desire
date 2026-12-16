@@ -55,10 +55,11 @@ whose issue carries an unanswered ask from either installation working the next 
 
 ## Unclaimed issues
 An issue is unclaimed when it has no assignee, no open pull request references it, nobody
-commented in the last day that they are working on it, and it waits on nobody's design decision
-or APPROVE_EMOJI, such as a research brief awaiting its author's approval. To claim one, AGENT
-assigns it to itself and comments one line saying it is taking it. Blocked, it unassigns itself
-and says why on the issue.
+commented in the last day that they are working on it, and it waits on nobody's pending design
+decision or approval, such as a brief waiting on its author's 🚀. To claim one, AGENT assigns it
+to itself and comments one line saying it is taking it, before any code is written. Blocked, it
+unassigns itself and says why on the issue. At the end of the turn, it unassigns itself from every
+issue it claimed that has no open pull request, with a one-line reason.
 
 ## Reading the sweep
 [`sweep.py`](template/memory/.agents/skills/sweep/sweep.py) runs from the MEMORY_REPO clone as
