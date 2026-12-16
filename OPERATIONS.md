@@ -148,8 +148,10 @@ no thread may wait on an agent. A push can void an approval the rulesets count.
 
 ## Requesting a review
 Each WORK_REPO has a GitHub workflow that requests AGENT's review on a pull request when it opens
-ready for review or is marked ready (`pull_request` events `opened` with `draft` false, and
-`ready_for_review`); a draft gets no request. In Amp, a review-request spawner starts one review orb
+ready for review or is marked ready (`pull_request_target` events `opened` with `draft` false, and
+`ready_for_review`); a draft gets no request. `pull_request_target` runs even when the pull request
+has a merge conflict, which `pull_request` does not; it runs the base branch's copy of the
+workflow, which never checks the pull request out. In Amp, a review-request spawner starts one review orb
 per request, and that orb's thread owns the review: a later push is reviewed there.
 Other review bots may run on the same pull request alongside it.
 
